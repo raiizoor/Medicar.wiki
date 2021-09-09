@@ -1,0 +1,3 @@
+- Fix view specialty in doctor to see datas from FK - Okay
+- Fix filter in doctor do field specialty - Okay
+- Keep developing
